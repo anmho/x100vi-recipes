@@ -1,7 +1,7 @@
 {
   "name": "CineStill 800T",
-  "description": "Eterna with a cyan-green cast, coarse grain, deep shadows, and negative Clarity for neon and available light at night.",
-  "notes": "Matches the original 2024 recipe's Clarity -5. On the camera body, use Auto ISO with a ceiling of 6400. DR400 requires ISO 500 or higher. Suggested exposure compensation is -1/3 to +2/3 EV.",
+  "description": "Eterna with a cyan-green cast, coarse grain, and deep shadows for neon and available light at night.",
+  "notes": "Clarity is 0 for shooting responsiveness; apply the original recipe's -5 during RAW conversion if desired. On the camera body, use Auto ISO with a ceiling of 6400. DR400 requires ISO 500 or higher. Suggested exposure compensation is -1/3 to +2/3 EV.",
   "source": "https://fujixweekly.com/2024/04/16/cinestill-800t-fujifilm-x-trans-v-film-simulation-recipe/",
   "film_simulation": "eterna",
   "dynamic_range": "400",
@@ -22,7 +22,7 @@
   "color": 4,
   "sharpness": -3,
   "noise_reduction": -4,
-  "clarity": -5,
+  "clarity": 0,
   "image_quality": "fine_raw",
   "image_size": "l_3:2"
 }

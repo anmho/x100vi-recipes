@@ -20,9 +20,9 @@
   "color": 4,
   "sharpness": -4,
   "noise_reduction": -4,
-  "clarity": -4,
+  "clarity": 0,
   "description": "Golden Classic Chrome with soft tones and coarse grain for beaches, road trips, and golden hour.",
-  "notes": "Classic Chrome replaces Eterna in the previous adaptation. Other settings are retained from that version. Clarity -4 matches Osan Bilgi's published setting; this custom adaptation still differs in other settings, including DR100.",
+  "notes": "Classic Chrome replaces Eterna in the previous adaptation. Other settings are retained from that version, including warm white balance and DR100. The original recipe's Clarity -4 can be applied during RAW conversion if desired.",
   "source": "https://www.osan-bilgi.com/summer-chrome",
   "image_quality": "fine_raw",
   "image_size": "l_3:2"
