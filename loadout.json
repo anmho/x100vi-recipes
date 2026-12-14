@@ -1,0 +1,15 @@
+{
+  "slots": {
+    "C1": "provia-rich.json",
+    "C2": "natural-ambience.json",
+    "C3": "fujicolor-100-industrial.json",
+    "C4": "eddys-point-and-shoot.json",
+    "C5": "summer-chrome.json",
+    "C6": "eterna-ethereal.json",
+    "C7": "cinestill-800t.json"
+  },
+  "inactive": [
+    "reggies-portra.json",
+    "summer-chrome-eterna-adaptation.json"
+  ]
+}

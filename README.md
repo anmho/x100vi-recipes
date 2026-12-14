@@ -1,62 +1,61 @@
 # Fujifilm X100VI recipe loadout
 
-Seven recipe JSON files for a Fujifilm X100VI, with the current settings versioned in Git. Every file includes **FINE + RAW**, **L 3:2**, and **Clarity 0**.
+Seven complementary X100VI recipes, tracked as JSON in Git. All active recipes specify **FINE + RAW**, **L 3:2**, and **Clarity 0**. The active C1–C7 mapping is also recorded in [`loadout.json`](loadout.json).
 
-## Recipes and sample photos
+## Active slots
 
-The links below lead to example photographs from the recipe creator or publisher. Where this loadout changes a published recipe, the example is a visual reference rather than an exact match for the settings in this repository.
+| Slot | Recipe | Base simulation | Look and use | Recipe file | Creator examples |
+|---|---|---|---|---|---|
+| C1 | **Provia Rich** | Provia | Full color, softer contrast, and subtle grain for cars, food, and everyday photos. | [provia-rich.json](provia-rich.json) | [Reggie's Portra inspiration](https://reggiebphotography.com/blog/the-most-versatile-fujifilm-x-trans-iv-film-simulation-recipe-reggies-portra) |
+| C2 | **Natural Ambience** | Astia | Gentle color and flattering skin for portraits, cafés, restaurants, and everyday moments. | [natural-ambience.json](natural-ambience.json) | [Natural Ambience recipe and examples](https://film.recipes/2023/04/07/natural-ambience-a-pure-tones-film-recipe/) |
+| C3 | **Fujicolor 100 Industrial** | Reala Ace | Understated analog character for Japanese countryside, stations, storefronts, travel, and documentary scenes. | [fujicolor-100-industrial.json](fujicolor-100-industrial.json) | [FUJI X WEEKLY recipe and X100VI photos](https://fujixweekly.com/2024/04/05/fujicolor-100-industrial-fujifilm-x100vi-x-trans-v-film-simulation-recipe/) |
+| C4 | **Eddy's Point & Shoot** | Classic Negative | Coarse-grained, spontaneous snapshot color for parties, flash, festivals, and candid friends. | [eddys-point-and-shoot.json](eddys-point-and-shoot.json) | [Eddy Maynard's examples and recipe](https://www.youtube.com/watch?v=yvpPy6mt01c) |
+| C5 | **Summer Chrome** | Classic Chrome | Your warm, grainy adaptation for bright summer scenes and golden hour. | [summer-chrome.json](summer-chrome.json) | [Osan Bilgi's original recipe and photos](https://www.osan-bilgi.com/summer-chrome) — visual reference; settings differ |
+| C6 | **Eterna Ethereal** | Eterna | Soft, muted, atmospheric rendering for fog, rain, mountains, quiet scenes, and dreamy landscapes. | [eterna-ethereal.json](eterna-ethereal.json) | [Eterna recipe gallery](https://filmsimrecipes.com/simulations/eterna/) — general Eterna examples, not this custom recipe |
+| C7 | **CineStill 800T** | Eterna | Green-cyan artificial-light color, strong grain, and deep shadows for neon, garages, night driving, and ambient-light scenes after dark. | [cinestill-800t.json](cinestill-800t.json) | [FUJI X WEEKLY X100VI examples and original 2024 X-Trans V recipe](https://fujixweekly.com/2024/04/16/cinestill-800t-fujifilm-x-trans-v-film-simulation-recipe/) |
 
-| Slot | Recipe | What it looks like | Recipe file | Example photos |
-|---|---|---|---|---|
-| C1 | **Provia Rich** | Custom Provia take on Reggie's Portra: rich, natural color, softened contrast, and a little grain. | [provia-rich.json](provia-rich.json) | [Reggie's Portra sample gallery](https://reggiebphotography.com/blog/the-most-versatile-fujifilm-x-trans-iv-film-simulation-recipe-reggies-portra) — source look, before our Provia change |
-| C2 | **Fujicolor 100 Industrial** | Reala Ace with warm tungsten-balanced color and restrained contrast; suited to travel, streets, and everyday scenes. The camera stores a shortened label. | [fujicolor-100-industrial.json](fujicolor-100-industrial.json) | [FUJI X WEEKLY: recipe and X100VI photos](https://fujixweekly.com/2024/04/05/fujicolor-100-industrial-fujifilm-x100vi-x-trans-v-film-simulation-recipe/) |
-| C3 | **Reggie's Portra** | Warm, versatile Classic Chrome color with gentle contrast and a documentary feel; portraits, street, and daily life. | [reggies-portra.json](reggies-portra.json) | [Reggie Ballesteros's recipe and sample gallery](https://reggiebphotography.com/blog/the-most-versatile-fujifilm-x-trans-iv-film-simulation-recipe-reggies-portra) |
-| C4 | **Eddy's Point & Shoot** | Bold Classic Negative snapshot character for flash, parties, and nightlife. | [eddys-point-and-shoot.json](eddys-point-and-shoot.json) | [Eddy Maynard's X100V examples and recipe](https://www.youtube.com/watch?v=yvpPy6mt01c) |
-| C5 | **Summer Chrome** | Warm, vivid, nostalgic color for summer scenes and golden hour. This loadout uses Eterna and Clarity 0, so it differs from the linked creator recipe. | [summer-chrome.json](summer-chrome.json) | [Osan Bilgi's Summer Chrome examples](https://filmsimrecipes.com/project/summer-chrome/) |
-| C6 | **Eterna Ethereal** | Custom Eterna look with soft contrast, open shadows, and restrained color; for cars and atmospheric scenery. | [eterna-ethereal.json](eterna-ethereal.json) | [Eterna recipe gallery and sample photos](https://filmsimrecipes.com/simulations/eterna/) — Eterna references, not this custom recipe |
-| C7 | **Natural Ambience** | Gentle Astia color with natural skin and earthy tones; portraits, subjects, and bright everyday scenes. | [natural-ambience.json](natural-ambience.json) | [Film Recipes: Natural Ambience sample gallery](https://film.recipes/2023/04/07/natural-ambience-a-pure-tones-film-recipe/) |
+The photo links show the creators' published settings or examples of the base simulation.
 
-Published recipe settings and sample images belong to their credited creators. See each linked page for the original settings and image credits.
+## Changes and preserved recipes
 
-## Changes in this loadout
+- **C3 Fujicolor 100 Industrial** keeps its abbreviated camera label, `FUJICOLOR 100 IND`.
+- **C5 Summer Chrome** switches the former Eterna adaptation's base simulation to Classic Chrome and retains its other settings, including warm R+5/B−6 white balance, DR100, and Clarity 0. It is a personal adaptation, not Osan Bilgi's exact published recipe; Osan's recipe uses DR400, stronger Color Chrome, Sharpness 0, and Clarity -4. The former Eterna version is preserved in [summer-chrome-eterna-adaptation.json](summer-chrome-eterna-adaptation.json).
+- **C7 CineStill 800T** uses the original 2024 X-Trans V settings with Clarity at 0 in place of −5 for faster shot saving. The [X100VI manual](https://fujifilm-dsc.com/en/manual/x100vi/menu_shooting/image_quality_setting/) specifies ISO 500 or higher for DR400. The recipe notes include the source's Auto ISO ceiling and exposure guidance.
+- **Reggie's Portra** moves out of the active loadout. Its [original JSON](reggies-portra.json) is preserved.
 
-- Created **Provia Rich** by adapting Reggie's Portra: changed the film simulation from Classic Chrome to Provia while retaining its recipe character.
-- Renamed our custom **Provia Portra** to **Provia Rich** and **Natural Cinema** to **Eterna Ethereal**. Established recipe names and creator attribution remain intact.
-- Set **Clarity to 0** in all seven slots for responsiveness and use with a Black Mist filter.
-- Set **Image Quality to FINE + RAW** and **Image Size to L 3:2** in all seven slots.
-- Used Eterna for **Summer Chrome** in this loadout; its linked example page shows Osan Bilgi's published Classic Chrome version.
-- Kept the C2 camera label abbreviated as `FUJICOLOR 100 IND`.
-- The tracked **Reggie's Portra** file records WB shift R0/B0, Highlight/Shadow 0/0, and Color Chrome FX Blue Off. Reggie Ballesteros's published recipe uses R+2/B−4, Highlight/Shadow −1/−1, and FX Blue Weak; the sample gallery is a reference for the original look, not those altered values.
+## Install on an X100VI with Codex or Claude Code
 
-These files track recipe settings, not every camera menu. The `x100vi` skill does not expose RAW recording compression over USB; choose **Lossless Compressed** separately in the camera's RAW recording menu if desired.
-
-## Install the skill and recipes
-
-1. Install Node.js 22.20 or later, then install the skill for Codex and Claude Code:
+1. Install Node.js 22.20 or later. Install the [x100vi skill](https://github.com/volodymyrsmirnov/x100vi-skill) for Codex and Claude Code:
 
    ```bash
    npx skills add volodymyrsmirnov/x100vi-skill -g -a codex -a claude-code -y
    ```
 
-   The command installs the [x100vi skill](https://github.com/volodymyrsmirnov/x100vi-skill), which uses the camera's USB connection to read, write, and verify recipes. Start a new agent session after installation.
+   Start a new agent session after installing the skill.
 
-2. Download this public recipe repository:
+2. Clone this repository and open it in your coding agent:
 
    ```bash
    git clone https://github.com/anmho/x100vi-recipes.git
    cd x100vi-recipes
    ```
 
-3. On the camera, set **MENU/OK → NETWORK/USB SETTING → CONNECTION MODE → USB RAW CONV./BACKUP RESTORE**. Connect the camera with a USB-C data cable and turn it on. If it was already connected when you changed the mode, unplug and reconnect it.
+3. On the camera, set **MENU/OK → NETWORK/USB SETTING → CONNECTION MODE → USB RAW CONV./BACKUP RESTORE**. Connect it using a USB-C data cable and turn it on. If it was connected before changing the mode, reconnect it.
 
-4. In a new Codex or Claude Code session opened in the cloned repository, paste the prompt below. The agent should check the camera and slots, write the recipes, then read them back to verify. If a target slot already contains another recipe, it should show you what is there and wait for your decision before replacing it.
+4. Paste this prompt into Codex or Claude Code:
 
-### Copyable install prompt
+   ```text
+   Use the $x100vi skill to install this repository's active recipes on my Fujifilm X100VI, using the C1–C7 mapping in loadout.json and README.md.
 
-```text
-Use the $x100vi skill to install this repository's seven recipe JSON files onto my Fujifilm X100VI, using the C1–C7 mapping in README.md.
+   First check that the camera is ready and read the current C1–C7 slots. Use the tracked JSON files as the source of truth. Do not install the inactive recipes. Do not restore a camera backup or change unrelated camera menus.
 
-First check that the camera is ready and read the current C1–C7 slots. Use these tracked JSON files as the recipe source of truth; do not restore a full-camera settings file. Before replacing any occupied slot, show me its current recipe and ask for approval for that slot. Install approved recipes into their mapped slots, preserving the recipe names where the camera allows. Read every written slot back and compare its settings with the JSON file. Report any differences or settings that the tool cannot set. Do not change other camera menus. Clarity should remain 0, Image Quality FINE + RAW, and Image Size L 3:2 as specified in the files. RAW recording compression is not represented here; if I want Lossless Compressed, tell me where to set it manually on the camera.
-```
+   Before writing any occupied slot, show me which recipe is there and wait for my approval to replace it. Install only after I approve each occupied slot. Then read each written slot back and compare its settings with its JSON. Report differences and settings the tool cannot write. Do not proceed with camera writes unless I explicitly authorize them in this conversation.
 
-If installing just one recipe, replace “the seven recipe JSON files” with the desired filename and name the C1–C7 destination slot explicitly.
+   Preserve FINE + RAW, L 3:2, and Clarity 0 from the recipe files. RAW compression is not represented by this tool; tell me where to select Lossless Compressed manually if I want it.
+   ```
+
+The skill uses the camera's own processor to preview RAFs without saving anything to the camera. A recipe write is a separate operation and changes a custom slot; get approval for occupied slots before replacing them.
+
+## Settings boundaries
+
+The JSON recipes describe supported shooting-look settings, not every camera menu. ISO, auto-ISO limits, exposure compensation, aperture, shutter, focus, drive, metering, flash, and RAW compression are outside the skill's recipe write interface. Check `notes` in the relevant JSON and set body-only values directly on the camera.

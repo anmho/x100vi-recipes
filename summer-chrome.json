@@ -2,7 +2,7 @@
   "name": "Summer Chrome",
   "d_range_priority": "off",
   "dynamic_range": "100",
-  "film_simulation": "eterna",
+  "film_simulation": "classic_chrome",
   "grain": {
     "strength": "strong",
     "size": "large"
@@ -21,7 +21,9 @@
   "sharpness": -4,
   "noise_reduction": -4,
   "clarity": 0,
-  "description": "Warm, dreamy Eterna recipe for landscapes and golden hour.",
+  "description": "Golden Classic Chrome with soft tones and coarse grain for beaches, road trips, and golden hour.",
+  "notes": "Classic Chrome replaces Eterna in the previous adaptation. The existing warm white balance, DR100, sharpness -4, and Clarity 0 carry over.",
+  "source": "https://www.osan-bilgi.com/summer-chrome",
   "image_quality": "fine_raw",
   "image_size": "l_3:2"
 }

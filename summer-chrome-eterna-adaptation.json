@@ -1,0 +1,27 @@
+{
+  "name": "Summer Chrome Eterna",
+  "d_range_priority": "off",
+  "dynamic_range": "100",
+  "film_simulation": "eterna",
+  "grain": {
+    "strength": "strong",
+    "size": "large"
+  },
+  "color_chrome_effect": "off",
+  "color_chrome_fx_blue": "strong",
+  "smooth_skin": "off",
+  "white_balance": {
+    "mode": "auto",
+    "shift_r": 5,
+    "shift_b": -6
+  },
+  "highlight": -2,
+  "shadow": -2,
+  "color": 4,
+  "sharpness": -4,
+  "noise_reduction": -4,
+  "clarity": 0,
+  "description": "Archived Eterna-based Summer Chrome adaptation from the previous loadout.",
+  "image_quality": "fine_raw",
+  "image_size": "l_3:2"
+}

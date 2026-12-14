@@ -25,6 +25,6 @@
   "image_size": "l_3:2",
   "lens_modulation_optimizer": "on",
   "color_space": "srgb",
-  "description": "A custom Eterna recipe with soft contrast, open shadows and restrained color for cars and atmospheric scenery.",
+  "description": "Soft contrast and muted Eterna color for fog, rain, mountain scenery, and quiet scenes.",
   "notes": "DR200 requires ISO 250 or higher; set ISO on the camera body."
 }
