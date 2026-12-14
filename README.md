@@ -1,6 +1,6 @@
 # Fujifilm X100VI recipe loadout
 
-Seven complementary X100VI recipes, tracked as JSON in Git. All active recipes specify **FINE + RAW**, **L 3:2**, and **Clarity 0**. The active C1–C7 mapping is also recorded in [`loadout.json`](loadout.json).
+Seven complementary X100VI recipes, tracked as JSON in Git. All active recipes specify **FINE + RAW** and **L 3:2**. Clarity follows each recipe's published setting where available, while custom recipes retain their documented value. The active C1–C7 mapping is also recorded in [`loadout.json`](loadout.json).
 
 ## Active slots
 
@@ -19,9 +19,23 @@ The photo links show the creators' published settings or examples of the base si
 ## Changes and preserved recipes
 
 - **C3 Fujicolor 100 Industrial** keeps its abbreviated camera label, `FUJICOLOR 100 IND`.
-- **C5 Summer Chrome** switches the former Eterna adaptation's base simulation to Classic Chrome and retains its other settings, including warm R+5/B−6 white balance, DR100, and Clarity 0. It is a personal adaptation, not Osan Bilgi's exact published recipe; Osan's recipe uses DR400, stronger Color Chrome, Sharpness 0, and Clarity -4. The former Eterna version is preserved in [summer-chrome-eterna-adaptation.json](summer-chrome-eterna-adaptation.json).
-- **C7 CineStill 800T** uses the original 2024 X-Trans V settings with Clarity at 0 in place of −5 for faster shot saving. The [X100VI manual](https://fujifilm-dsc.com/en/manual/x100vi/menu_shooting/image_quality_setting/) specifies ISO 500 or higher for DR400. The recipe notes include the source's Auto ISO ceiling and exposure guidance.
+- **C5 Summer Chrome** switches the former Eterna adaptation's base simulation to Classic Chrome and retains its other settings, including warm R+5/B−6 white balance and DR100. Its Clarity is -4 to match Osan Bilgi's published setting. This is still a personal adaptation, not the exact published recipe; Osan's version uses DR400, stronger Color Chrome, and Sharpness 0. The former Eterna version is preserved in [summer-chrome-eterna-adaptation.json](summer-chrome-eterna-adaptation.json).
+- **C7 CineStill 800T** uses the original 2024 X-Trans V settings, including Clarity -5. The [X100VI manual](https://fujifilm-dsc.com/en/manual/x100vi/menu_shooting/image_quality_setting/) specifies ISO 500 or higher for DR400. The recipe notes include the source's Auto ISO ceiling and exposure guidance.
 - **Reggie's Portra** moves out of the active loadout. Its [original JSON](reggies-portra.json) is preserved.
+
+### Clarity settings
+
+| Recipe | Published or stated Clarity | Repository Clarity |
+|---|---:|---:|
+| Provia Rich (from Reggie's Portra) | 0 | 0 |
+| Natural Ambience | 0 | 0 |
+| Fujicolor 100 Industrial (X100VI version) | 0 or -2 | 0 |
+| Eddy's Point & Shoot (with diffusion filter) | 0 | 0 |
+| Summer Chrome | -4 | -4 |
+| Eterna Ethereal (custom) | No published baseline | 0 |
+| CineStill 800T (original X-Trans V) | -5 | -5 |
+
+Non-zero Clarity adds image-save processing time. ISO, auto-ISO limits, and exposure compensation are notes because the x100vi tool cannot set them over USB. DR400 requires ISO 500 or higher; Natural Ambience and Eterna Ethereal use DR200 and require ISO 250 or higher.
 
 ## Install on an X100VI with Codex or Claude Code
 
@@ -51,7 +65,7 @@ The photo links show the creators' published settings or examples of the base si
 
    Before writing any occupied slot, show me which recipe is there and wait for my approval to replace it. Install only after I approve each occupied slot. Then read each written slot back and compare its settings with its JSON. Report differences and settings the tool cannot write. Do not proceed with camera writes unless I explicitly authorize them in this conversation.
 
-   Preserve FINE + RAW, L 3:2, and Clarity 0 from the recipe files. RAW compression is not represented by this tool; tell me where to select Lossless Compressed manually if I want it.
+   Preserve FINE + RAW, L 3:2, and each recipe's Clarity value from its JSON file. RAW compression is not represented by this tool; tell me where to select Lossless Compressed manually if I want it.
    ```
 
 The skill uses the camera's own processor to preview RAFs without saving anything to the camera. A recipe write is a separate operation and changes a custom slot; get approval for occupied slots before replacing them.
