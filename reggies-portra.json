@@ -1,0 +1,27 @@
+{
+  "name": "Reggie's Portra",
+  "d_range_priority": "off",
+  "dynamic_range": "auto",
+  "film_simulation": "classic_chrome",
+  "grain": {
+    "strength": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "off",
+  "smooth_skin": "off",
+  "white_balance": {
+    "mode": "auto",
+    "shift_r": 0,
+    "shift_b": 0
+  },
+  "highlight": 0,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": -2,
+  "noise_reduction": -4,
+  "clarity": 0,
+  "description": "Classic Chrome portrait recipe with rich color and a documentary feel.",
+  "image_quality": "fine_raw",
+  "image_size": "l_3:2"
+}

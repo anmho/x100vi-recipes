@@ -1,0 +1,30 @@
+{
+  "name": "Eterna Ethereal",
+  "d_range_priority": "off",
+  "dynamic_range": "200",
+  "film_simulation": "eterna",
+  "grain": {
+    "strength": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "weak",
+  "color_chrome_fx_blue": "off",
+  "smooth_skin": "off",
+  "white_balance": {
+    "mode": "auto",
+    "shift_r": 0,
+    "shift_b": 0
+  },
+  "highlight": -1,
+  "shadow": -1,
+  "color": 1,
+  "sharpness": -1,
+  "noise_reduction": -4,
+  "clarity": 0,
+  "image_quality": "fine_raw",
+  "image_size": "l_3:2",
+  "lens_modulation_optimizer": "on",
+  "color_space": "srgb",
+  "description": "A custom Eterna recipe with soft contrast, open shadows and restrained color for cars and atmospheric scenery.",
+  "notes": "DR200 requires ISO 250 or higher; set ISO on the camera body."
+}

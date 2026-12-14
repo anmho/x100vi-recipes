@@ -1,0 +1,29 @@
+{
+  "name": "Provia Rich",
+  "d_range_priority": "off",
+  "dynamic_range": "auto",
+  "film_simulation": "provia",
+  "grain": {
+    "strength": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "weak",
+  "smooth_skin": "off",
+  "white_balance": {
+    "mode": "auto",
+    "shift_r": 2,
+    "shift_b": -4
+  },
+  "highlight": -1,
+  "shadow": -1,
+  "color": 2,
+  "sharpness": -2,
+  "noise_reduction": -4,
+  "clarity": 0,
+  "image_quality": "fine_raw",
+  "lens_modulation_optimizer": "on",
+  "color_space": "srgb",
+  "description": "Reggie's Portra with Provia replacing Classic Chrome. Rich colors, soft contrast, subtle analog texture and realistic photographic rendering.",
+  "image_size": "l_3:2"
+}

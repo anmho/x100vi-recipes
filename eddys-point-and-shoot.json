@@ -1,0 +1,27 @@
+{
+  "name": "Eddy's Point & Shoot",
+  "d_range_priority": "off",
+  "dynamic_range": "200",
+  "film_simulation": "classic_neg",
+  "grain": {
+    "strength": "strong",
+    "size": "large"
+  },
+  "color_chrome_effect": "off",
+  "color_chrome_fx_blue": "weak",
+  "smooth_skin": "off",
+  "white_balance": {
+    "mode": "auto",
+    "shift_r": 0,
+    "shift_b": 0
+  },
+  "highlight": 1,
+  "shadow": 0,
+  "color": 3,
+  "sharpness": -4,
+  "noise_reduction": -4,
+  "clarity": 0,
+  "description": "Bold Classic Negative snapshot look for parties and nightlife.",
+  "image_quality": "fine_raw",
+  "image_size": "l_3:2"
+}

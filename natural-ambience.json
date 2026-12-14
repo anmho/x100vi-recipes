@@ -1,0 +1,28 @@
+{
+  "name": "Natural Ambience",
+  "description": "Astia recipe with gentle, natural color for subjects, portraits and everyday scenes.",
+  "notes": "DR200 requires ISO 250 or higher; set ISO on the camera body.",
+  "source": "https://film.recipes/2023/04/07/natural-ambience-a-pure-tones-film-recipe/",
+  "film_simulation": "astia",
+  "dynamic_range": "200",
+  "d_range_priority": "off",
+  "grain": {
+    "strength": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "weak",
+  "color_chrome_fx_blue": "off",
+  "white_balance": {
+    "mode": "auto_ambience_priority",
+    "shift_r": 1,
+    "shift_b": -2
+  },
+  "highlight": 0,
+  "shadow": 1,
+  "color": 1,
+  "sharpness": -1,
+  "noise_reduction": -4,
+  "clarity": 0,
+  "image_quality": "fine_raw",
+  "image_size": "l_3:2"
+}

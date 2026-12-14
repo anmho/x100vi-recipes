@@ -1,0 +1,28 @@
+{
+  "name": "FUJICOLOR 100 IND",
+  "description": "Reala Ace with warm tungsten-balanced color and restrained contrast.",
+  "notes": "ISO Auto, max 6400. Exposure compensation typically -1/3 to +2/3 EV; set both on the camera body.",
+  "source": "https://fujixweekly.com/2024/04/05/fujicolor-100-industrial-fujifilm-x100vi-x-trans-v-film-simulation-recipe/",
+  "film_simulation": "reala_ace",
+  "dynamic_range": "400",
+  "grain": {
+    "strength": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "weak",
+  "color_chrome_fx_blue": "off",
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 3100,
+    "shift_r": 8,
+    "shift_b": -8
+  },
+  "highlight": 0.5,
+  "shadow": 1.5,
+  "color": -1,
+  "sharpness": -1,
+  "noise_reduction": -4,
+  "clarity": 0,
+  "image_quality": "fine_raw",
+  "image_size": "l_3:2"
+}
